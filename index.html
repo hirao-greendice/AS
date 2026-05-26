@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Puzzle Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell" aria-label="Puzzle game">
+    <section class="game-frame" aria-label="Game display">
+      <canvas id="gameCanvas" width="320" height="320"></canvas>
+    </section>
+
+    <section class="mobile-controls" aria-label="Controls">
+      <div class="dpad" aria-label="Movement controls">
+        <button class="control-btn dpad-up" type="button" aria-label="Up" data-input="up"></button>
+        <button class="control-btn dpad-left" type="button" aria-label="Left" data-input="left"></button>
+        <button class="control-btn dpad-right" type="button" aria-label="Right" data-input="right"></button>
+        <button class="control-btn dpad-down" type="button" aria-label="Down" data-input="down"></button>
+      </div>
+
+      <div class="action-pad" aria-label="Action controls">
+        <button class="control-btn action-btn button-b" type="button" aria-label="B" data-input="b">B</button>
+        <button class="control-btn action-btn button-a" type="button" aria-label="A" data-input="a">A</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
